@@ -344,4 +344,144 @@
         </pre>
 
         <ul>
-          <li><strong>Código/espacio (<em>Code/Space</em>):</strong> Formulado por Martin Dodge y Rob Kitchin (2011), describe la condición ontológica en la que el software y la espacialidad humana se coproducen mutuamente al punto de que uno no puede existir sin el otro. A diferencia de un &laquo;espacio con código&raquo; (donde una falla de software no cancela la función material de la sala), en un <em>código/espacio</em> (como un aeropuerto, una central logística automatizada o un sistema semafórico algorítmico), si el código informático se interrumpe, la espacialidad c
+          <li><strong>Código/espacio (<em>Code/Space</em>):</strong> Formulado por Martin Dodge y Rob Kitchin (2011), describe la condición ontológica en la que el software y la espacialidad humana se coproducen mutuamente al punto de que uno no puede existir sin el otro. A diferencia de un &laquo;espacio con código&raquo; (donde una falla de software no cancela la función material de la sala), en un <em>código/espacio</em> (como un aeropuerto, una central logística automatizada o un sistema semafórico algorítmico), si el código informático se interrumpe, la espacialidad colapsa y la función territorial deja de existir fácticamente.</li>
+          <li><strong>Medio técnico-científico-informacional:</strong> Categoría acuñada por Milton Santos (1996) para dar cuenta del estadio contemporáneo del espacio geográfico. En este periodo, los objetos geográficos son concebidos simultáneamente como técnicos e informacionales. Santos articula la dialéctica entre las <em>verticalidades</em> (vectores de integración abstracta, global y desterritorializante impuestos por grandes corporaciones o plataformas tecnológicas) y las <em>horizontalidades</em> (el territorio de todos, la solidaridad cotidiana contigua y las prácticas de resistencia de las poblaciones locales frente al mandato del algoritmo corporativo).</li>
+          <li><strong>Triangulación de la producción espacial lefebvriana:</strong> La reelaboración de la tríada de Henri Lefebvre (espacio percibido, concebido y vivido) permite descifrar las capas del espacio digital:
+            <ol type="a">
+              <li><strong>Espacio concebido algorítmicamente:</strong> La cartografía corporativa, el código fuente propietario y los modelos vectoriales que establecen el plano regulador del espacio informacional, esto es, la representación abstracta del espacio por parte de tecnócratas e ingenieros de software.</li>
+              <li><strong>Espacio percibido:</strong> Las prácticas espaciales mediadas por pantallas, rutas optimizadas por GPS y flujos materiales organizados por el cálculo logístico en tiempo real.</li>
+              <li><strong>Espacio vivido:</strong> Los espacios de representación donde el sujeto contemporáneo experimenta la alienación de la vigilancia algorítmica, pero también despliega tácticas cotidianas, afectividades híbridas y apropiaciones simbólicas que exceden la programación del software.</li>
+            </ol>
+          </li>
+          <li><strong>Geografías sintéticas, trabajo invisible y excedente conductual espacial:</strong> Las plataformas contemporáneas no solo mapean el mundo, sino que generan geografías sintéticas (Antonello Romano), es decir, simulaciones espaciales probabilísticas que anticipan y provocan el movimiento humano. Esta arquitectura descansa sobre una vasta división internacional del trabajo constituida por trabajadores fantasma (<em>ghost workers</em>, Brandon Marc Finn): moderadores de contenido, anotadores de datos satelitales y clasificadores de imágenes en el Sur Global sometidos a precarización absoluta. Dicha maquinaria viabiliza lo que Shoshana Zuboff identifica como la extracción del excedente conductual: el rastreo exhaustivo de la localización, el ritmo de desplazamiento y la proxémica de los cuerpos con fines de monetización y modelado conductual dentro del capitalismo de vigilancia.</li>
+        </ul>
+      </section>
+
+      <section id="seccion-4">
+        <h2>4. REFLEXIONES SOBRE LA GEOIA (INTELIGENCIA ARTIFICIAL GEOESPACIAL) Y LOS MODELOS DE MUNDO</h2>
+
+        <h3>4.1 Del mapeo descriptivo a la gobernanza anticipatoria y los Modelos de Mundo</h3>
+        <p>La convergencia entre la inteligencia artificial y el análisis espacial ha provocado una mutación epistemológica cualitativa. Se ha transitado desde la cartografía representacional pasiva, aquella orientada a registrar <em>post hoc</em> lo ocurrido sobre la superficie terrestre, hacia una gobernanza territorial algorítmica y anticipatoria. Las arquitecturas de GeoIA (Geospatial Artificial Intelligence) acopladas a la sensorización pervasiva del Internet de las Cosas (IoT) ya no se limitan a describir la localización de los fenómenos, sino que operan mediante aprendizaje profundo (<em>deep learning</em>) para clasificar, simular y gobernar el espacio en tiempo real.</p>
+        <p>En la frontera de esta técnica se sitúan los denominados World Models (Modelos de Mundo) aplicados a la geocomputación: sistemas de redes neuronales autorregresivas y generativas diseñados para internalizar la física, las dinámicas poblacionales y las variaciones climáticas del planeta. Estos modelos simulan escenarios territoriales prospectivos con el propósito de optimizar desde la dispersión de patrullas policiales predictivas hasta la canalización de inversiones inmobiliarias mediante análisis hedónicos automatizados. En este punto, la cartografía deja de ser una representación mimética de la superficie para erigirse en un motor cibernético directivo: una máquina de cálculo ontológico que produce la realidad espacial antes de que acontezca físicamente.</p>
+
+        <h3>4.2 El mapa invisible y la reconfiguración perceptiva de la ciudad</h3>
+        <p>La GeoIA opera fenomenológicamente como un &laquo;mapa invisible&raquo;. El usuario urbano contemporáneo ya no interactúa frontalmente con una proyección cartográfica estática de papel o un atlas topográfico, sino con interfaces dinámicas de baja fricción que filtran algorítmicamente el entorno en función de perfiles predictivos y subastas de visibilidad publicitaria en microsegundos.</p>
+        <p>Esta mediación reconfigura de raíz la noción clásica de legibilidad urbana y los &laquo;mapas mentales&raquo; que Kevin Lynch sistematizó en la década de 1960. Los hitos, sendas, nodos, bordes y barrios lynchianos ya no se consolidan exclusivamente a través del recorrido corpóreo, la experiencia sensible y la sedimentación mnémica en el tejido físico. En su lugar, el algoritmo genera túneles perceptivos personalizados: la ruta más rápida calculada por un motor de ruteo minimiza la fricción espacial, elimina la contingencia y el encuentro imprevisto con la alteridad urbana, y reduce el territorio a un corredor optimizado de consumo y desplazamiento funcional. La ciudad percibida se vuelve fragmentaria, aséptica y atomizada según parámetros de conveniencia algorítmica.</p>
+
+        <h3>4.3 Soberanía territorial de datos, gemelos digitales y despojo simbólico</h3>
+        <p>El despliegue de los gemelos digitales territoriales (Digital Twins) agudiza asimetrías geoeconómicas estructurales. Se consolida una dinámica de extractivismo informacional donde los datos abiertos generados por agencias públicas, institutos estadísticos nacionales e infraestructuras urbanas estatales son absorbidos, procesados y privatizados por conglomerados tecnológicos transnacionales (las denominadas Big Tech globales).</p>
+        <p>Este fenómeno deviene en una erosión crítica de la soberanía de los Estados-nación periféricos. Mientras las corporaciones construyen réplicas digitales hiperprecisas de los territorios para monetizar la gestión de servicios y predecir conductas colectivas, amplias regiones del Sur Global quedan relegadas a la categoría de &laquo;desiertos de datos&raquo; (<em>data voids</em>) o son representadas a través de &laquo;geografías falsas&raquo; distorsionadas por sesgos algorítmicos colonizantes. Simultáneamente, la conversión del topos en metadato propietario privatiza el archivo memorial de las comunidades: la toponimia vernácula, los relatos barriales, el patrimonio inmaterial y los conflictos socioespaciales históricos son omitidos de la cartografía algorítmica por carecer de valor transaccional, provocando un despojo de la memoria territorial colectiva.</p>
+
+        <pre class="diagram" role="img" aria-label="Flujo extractivo de datos espaciales y despojo soberano">
+       FLUJO EXTRACTIVO DE DATOS ESPACIALES Y DESPOJO SOBERANO
+
+    Territorio Material Situado (Sur Global / Comunidades Locales)
+               │
+               ▼  [Extracción no remunerada de datos de movilidad,
+               │   imágenes de calles y catastro público abierto]
+               │
+    Enclaves Corporativos de Cómputo (Big Tech / Nube Transnacional)
+               │
+               ▼  [Entrenamiento de GeoIA, Redes Convolucionales
+               │   y Modelos de Mundo Propietarios]
+               │
+    Gemelo Digital Territorial y Gobernanza Algorítmica Anticipatoria
+               │
+               ▼  [Venta de servicios de optimización urbana a los
+               │   propios Estados de donde se extrajo el dato primario]
+               │
+    Dependencia Tecnocrática, Desierto de Datos y Amnesia Simbólica
+        </pre>
+
+        <h3>4.4 Tensión epistemológica: Crítica materialista y poética del habitar</h3>
+        <p>Frente a la hegemonía del tecnosolucionismo, se torna imperativo evitar una doble trampa epistemológica: por un lado, el determinismo técnico pesimista que concibe a la sociedad como un autómata impotente sometido a la computación planetaria; por el otro, el humanismo ingenuo que ignora la coerción material de los dispositivos digitales contemporáneos.</p>
+        <p>La investigación postula la necesidad de articular dialécticamente la geografía crítica radical con la geografía humanista y fenomenológica (Alicia Lindón, Daniel Hiernaux, Yi-Fu Tuan). Es preciso denunciar las relaciones asimétricas de producción, el extractivismo infraestructural y los algoritmos securitarios que subyacen a la GeoIA, pero sin resignar el análisis de la resistencia microscópica: la persistencia del afecto territorial, la topofilia, el vagabundeo azaroso como desobediencia cibernética y la resignificación poética del habitar que los cuerpos despliegan diariamente para fracturar el orden unívoco del código.</p>
+      </section>
+
+      <section id="seccion-5">
+        <h2>5. MATRIZ DE SÍNTESIS CRONOLÓGICA DEL CONCEPTO</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Fase / periodo</th>
+                <th>Denominación dominante</th>
+                <th>Concepción ontológica</th>
+                <th>Referentes clave</th>
+                <th>Contradicción / crítica material</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Fase I (1950–1980)</strong></td>
+                <td>Espacio isotrópico / capas computacionales de información</td>
+                <td>Espacio absoluto y relacional geométrico; sustrato material reducible a matrices binarias y leyes físico-matemáticas universales.</td>
+                <td>Fred K. Schaefer, William Bunge, Brian Berry, Roger Tomlinson.</td>
+                <td>Reduccionismo fisicalista; funcionalismo burocrático estatal y omisión de los antagonismos de clase y poder territorial.</td>
+              </tr>
+              <tr>
+                <td><strong>Fase II (1984–1999)</strong></td>
+                <td>Ciberespacio / geografía virtual / espacio de los flujos</td>
+                <td>Espacio inmaterial, paralelo y desencarnado; mito de la anulación de la distancia física por las redes telemáticas globales.</td>
+                <td>William Gibson, Frances Cairncross, Manuel Castells, Horacio Capel, Michael Batty.</td>
+                <td>Fetichismo tecnológico; ocultamiento de las redes físicas de cableado y reproducción de desigualdades centro-periferia.</td>
+              </tr>
+              <tr>
+                <td><strong>Fase III (1995–2010)</strong></td>
+                <td>SIG críticos / cibergeografía materialista</td>
+                <td>Ensamblaje técnico-político; el código y la red concebidos como infraestructuras territoriales físicas de poder y vigilancia.</td>
+                <td>John Pickles, Martin Dodge, Rob Kitchin, Stephen Graham, Simon Marvin, Gustavo Buzai.</td>
+                <td>Cooptación de los SIG por la tecnocracia de seguridad; inicio de la fragmentación urbana digital y asimetrías Norte-Sur.</td>
+              </tr>
+              <tr>
+                <td><strong>Fase IV (2010–presente)</strong></td>
+                <td>Código/Espacio / GeoIA y ensamblajes de gobernanza algorítmica</td>
+                <td>Espacio híbrido indisoluble; gobernanza predictiva y producción automatizada del territorio mediante IA y modelos de mundo.</td>
+                <td>Henri Lefebvre, Milton Santos, Martin Dodge, Rob Kitchin, Shoshana Zuboff, Brandon Marc Finn, Antonello Romano.</td>
+                <td>Extractivismo masivo de datos espaciales, precarización del trabajo invisible (ghost work) y pérdida de la soberanía territorial.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="seccion-6">
+        <h2>6. FUENTES CONSULTADAS Y APARATO BIBLIOGRÁFICO</h2>
+        <ul class="bibliography">
+          <li>Batty, M. (1997). The computable city. <em>International Planning Studies</em>, 2(2), 155–173.</li>
+          <li>Berry, B. J. L. (1964). Approaches to regional analysis: A synthesis. <em>Annals of the Association of American Geographers</em>, 54(1), 2–11.</li>
+          <li>Bunge, W. (1962). <em>Theoretical Geography</em>. C. W. K. Gleerup.</li>
+          <li>Buzai, G. D. (2003). <em>Mapas Sociales Urbanos</em>. Lugar Editorial.</li>
+          <li>Cairncross, F. (1997). <em>The Death of Distance: How the Communications Revolution Will Change Our Lives</em>. Harvard Business School Press.</li>
+          <li>Capel, H. (1994). Las telecomunicaciones y el espacio geográfico. <em>Scripta Nova. Revista Electrónica de Geografía y Ciencias Sociales</em>, (en línea).</li>
+          <li>Castells, M. (1996). <em>The Rise of the Network Society</em> (The Information Age: Economy, Society and Culture, Vol. I). Blackwell Publishers.</li>
+          <li>Dodge, M., &amp; Kitchin, R. (2001). <em>Mapping Cyberspace</em>. Routledge.</li>
+          <li>Dodge, M., &amp; Kitchin, R. (2011). <em>Code/Space: Software and Everyday Life</em>. The MIT Press.</li>
+          <li>Finn, B. M. (2022). Labouring the automated city: Invisible work in the geospatial pipeline. <em>Urban Geography</em>, 43(8), 1189–1209.</li>
+          <li>Gibson, W. (1984). <em>Neuromancer</em>. Ace Books.</li>
+          <li>Graham, S., &amp; Marvin, S. (2001). <em>Splintering Urbanism: Networked Infrastructures, Technological Mobilities and the Urban Condition</em>. Routledge.</li>
+          <li>Harley, J. B. (1989). Deconstructing the map. <em>Cartographica: The International Journal for Geographic Information and Geovisualization</em>, 26(2), 1–20.</li>
+          <li>Harvey, D. (1989). <em>The Condition of Postmodernity: An Enquiry into the Origins of Cultural Change</em>. Blackwell.</li>
+          <li>Lefebvre, H. (1974). <em>La production de l'espace</em>. Éditions Anthropos.</li>
+          <li>Lindón, A., &amp; Hiernaux, D. (Eds.). (2006). <em>Tratado de Geografía Humana</em>. Anthropos / Universidad Autónoma Metropolitana.</li>
+          <li>López-Levi, L. (2003). Espacio y ciberespacio: Ensayando una aproximación geográfica. <em>Revista Bibliográfica de Geografía y Ciencias Sociales</em>, 8(456).</li>
+          <li>Lynch, K. (1960). <em>The Image of the City</em>. MIT Press.</li>
+          <li>Massey, D. (2005). <em>For Space</em>. SAGE.</li>
+          <li>Pickles, J. (Ed.). (1995). <em>Ground Truth: The Social Implications of Geographic Information Systems</em>. Guilford Press.</li>
+          <li>Romano, A. (2020). <em>Geografie Sintetiche: Mappatura, algoritmi e produzione dello spazio urbano</em>. FrancoAngeli.</li>
+          <li>Santos, M. (1996). <em>A Natureza do Espaço: Técnica e Tempo, Razão e Emoção</em>. Hucitec.</li>
+          <li>Schaefer, F. K. (1953). Exceptionalism in geography: A methodological examination. <em>Annals of the Association of American Geographers</em>, 43(3), 226–249.</li>
+          <li>Tomlinson, R. F. (1967). <em>An Introduction to the Geo-Information System of the Canada Land Inventory</em>. Department of Forestry and Rural Development.</li>
+          <li>Tuan, Y.-F. (1977). <em>Space and Place: The Perspective of Experience</em>. University of Minnesota Press.</li>
+          <li>Zuboff, S. (2019). <em>The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power</em>. PublicAffairs.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="doc-footer">
+      <span>Registro histórico y conceptual · 2026</span>
+      <a href="#seccion-1">Volver al inicio</a>
+    </footer>
+  </div>
+</body>
+</html>
