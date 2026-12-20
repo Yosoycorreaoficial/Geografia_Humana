@@ -1,6 +1,6 @@
 # Tu territorio digital: guía cotidiana para usar la IA y la nube con criterio
 
-*Guía práctica y sin tecnicismos · Versión 1 · Diciembre de 2026*
+ Diciembre de 2026*
 
 > [!NOTE]
 > Esta guía es el resultado de una investigación independiente y personal. No pretende ser dogma ni sustituir la orientación de profesionales en seguridad informática, derecho o protección de datos.
