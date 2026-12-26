@@ -211,6 +211,8 @@ NN-nombre-de-la-teoria/
 
 ## 📄 Licencia
 
-Define aquí la licencia del repositorio (por ejemplo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)).
+Salvo que se indique lo contrario, el contenido original aportado a este repositorio se ofrece bajo [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Al reutilizarlo, atribuye la autoría, enlaza a la licencia e indica si hiciste cambios.
+
+Esta licencia **no cubre documentos, imágenes ni otros materiales de terceros** incluidos o enlazados aquí. Esos materiales conservan sus propias condiciones y derechos; la atribución bibliográfica no implica permiso para redistribuirlos. Antes de añadir una copia, verifica que su licencia o autorización permita compartirla. Si no puedes confirmarlo, enlaza a la fuente en lugar de subir el archivo.
 
 > ⚠️ Este repositorio es material de estudio. Se recomienda contrastar siempre con las obras originales y la bibliografía de cada carpeta.
