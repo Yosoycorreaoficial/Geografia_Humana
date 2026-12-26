@@ -95,9 +95,10 @@ timeline
 
 ## 📂 Estructura del repositorio
 
+Las carpetas de corrientes y recursos están directamente en la raíz:
+
 ```text
-Geografía-Humana/
-├── README.md
+raíz/
 ├── 00-introduccion/
 ├── 01-determinismo-ambiental/
 ├── 02-posibilismo/
@@ -113,6 +114,8 @@ Geografía-Humana/
     ├── glosario.md
     └── bibliografia-general.md
 ```
+
+La guía breve de esta sección está en [Geografía-Humana/README.md](Geografía-Humana/README.md).
 
 Cada carpeta de teoría sigue esta plantilla sugerida:
 
