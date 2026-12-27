@@ -15,5 +15,6 @@ Material de estudio organizado por corrientes teóricas y recursos generales.
 - [Nueva geografía cultural](../08-nueva-geografia-cultural/)
 - [Geografías feministas](../09-geografias-feministas/)
 - [Territorio y decolonialidad](../10-territorio-y-decolonialidad/)
+- [Variables identificadas](../recursos/variables.md)
 - [Glosario](../recursos/glosario.md)
 - [Bibliografía general](../recursos/bibliografia-general.md)

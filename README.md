@@ -111,11 +111,14 @@ raíz/
 ├── 09-geografias-feministas/
 ├── 10-territorio-y-decolonialidad/
 └── recursos/
+    ├── bibliografia-general.md
     ├── glosario.md
-    └── bibliografia-general.md
+    └── variables.md
 ```
 
 La guía breve de esta sección está en [Geografía-Humana/README.md](Geografía-Humana/README.md).
+
+El inventario inicial de [variables mencionadas en los materiales](recursos/variables.md) se irá ampliando conforme se incorporen fuentes.
 
 Cada carpeta de teoría sigue esta plantilla sugerida:
 
