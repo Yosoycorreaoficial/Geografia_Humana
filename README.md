@@ -1,6 +1,7 @@
 # 🌍 Geografía Humana
 
-Repositorio de estudio y consulta sobre la **Geografía Humana**: sus orígenes, sus corrientes teóricas, sus autores y sus conceptos clave. Cada teoría vive en su propia carpeta, con notas, resúmenes, esquemas y bibliografía.
+Repositorio es una recopilacion de estudio y consulta sobre la **Geografía Humana**: sus orígenes, sus corrientes teóricas, sus autores y sus conceptos clave. Cada teoría vive en su propia carpeta, con notas, resúmenes, esquemas y bibliografía.
+Este repositorio nace como un espacio conmemorativo y de homenaje hecho por un entusiasta de la disciplina, creado con el único fin de estudiar, recopilar y difundir los cimientos de la Geografía Humana.
 
 ---
 
